@@ -99,6 +99,14 @@ function Portfolio() {
           </small>
           <div className="portfolio_item-cta">
             <a
+              href="https://github.com/Tun95/shopfinity-app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn"
+            >
+              Github
+            </a>
+            <a
               href="https://shopfinity-app.vercel.app/"
               className="btn btn-primary"
               target="_blank"
