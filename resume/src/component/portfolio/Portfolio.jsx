@@ -8,6 +8,7 @@ import game from "../../asset/game.jpg";
 import gamead from "../../asset/gamead.jpg";
 import geegpay from "../../asset/geegpay.png";
 import shopfinity from "../../asset/shopfinity.png";
+import thriller from "../../asset/thriller.png";
 import mernstore from "../../asset/mernstore.png";
 import poqe from "../../asset/poqe.png";
 
@@ -58,6 +59,31 @@ function Portfolio() {
             </a>
           </div>
         </article>
+        <article className="portfolio_item">
+          <div className="portfolio_item-image">
+            <img src={thriller} alt="port1" />
+          </div>
+          <h3>Thrillers Travel</h3>
+          <small>
+            Thrillers Travel is a modern travel platform developed using Next.js
+            with TypeScript and Material-UI. As the frontend developer, I
+            focused on creating a seamless user experience, implementing
+            responsive design, and integrating dynamic features that enhance the
+            booking process. Explore the world with an intuitive interface that
+            makes planning your next adventure easy and enjoyable.
+          </small>
+          <div className="portfolio_item-cta">
+            <a
+              href="https://www.thrillers.travel/"
+              className="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Demo
+            </a>
+          </div>
+        </article>
+
         <article className="portfolio_item">
           <div className="portfolio_item-image">
             <img src={shopfinity} alt="port1" />
