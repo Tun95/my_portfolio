@@ -50,6 +50,14 @@ function Portfolio() {
           <small>[personal project]</small>
           <div className="portfolio_item-cta">
             <a
+              href="https://github.com/Tun95/mernstore"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn"
+            >
+              Github
+            </a>
+            <a
               href="https://mernstore-app.vercel.app/"
               className="btn btn-primary"
               target="_blank"
