@@ -16,7 +16,7 @@ function Portfolio() {
     <section id="portfolio">
       <h5>My Recent Work</h5>
       <h2>Portfolio</h2>
-      
+
       <div className="container portfolio_container">
         <article className="portfolio_item">
           <div className="portfolio_item-image">
@@ -46,7 +46,7 @@ function Portfolio() {
             <img src={mernstore} alt="port1" />
           </div>
           <h3>MernStore</h3>
-          <small>Currently being worked on</small>
+          <small>[personal project]</small>
           <div className="portfolio_item-cta">
             <a
               href="https://mernstore-app.vercel.app/"
@@ -73,7 +73,7 @@ function Portfolio() {
           </small>
           <div className="portfolio_item-cta">
             <a
-              href="https://www.shopfinity.xyz/"
+              href="https://shopfinity-app.vercel.app/"
               className="btn btn-primary"
               target="_blank"
               rel="noopener noreferrer"
