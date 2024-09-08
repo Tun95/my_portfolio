@@ -14,19 +14,19 @@ function Services() {
           <ul className="service_list">
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>Website Design</p>
+              <p>Prototyping & Interactive Mockups</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>Mobile App Design</p>
+              <p>User Flow Optimization</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>User Testing</p>
+              <p>Responsive Design</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>Wireframes &amp; Blueprints</p>
+              <p>Design System & Style Guides</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
@@ -42,27 +42,35 @@ function Services() {
           <ul className="service_list">
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>Full-stack development</p>
+              <p>RESTful API Development</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>E-commerce development</p>
+              <p>Database Management</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>Customized web app development</p>
+              <p>Third-Party Integrationst</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>Stactic web service</p>
+              <p>Cloud Deployment</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>QA &amp; Testing</p>
+              <p>Version Control & CI/CD</p>
             </li>
             <li>
               <i className="fa-solid fa-check"></i>
-              <p>Web Support and Maintenance</p>
+              <p>Performance Optimization</p>
+            </li>{" "}
+            <li>
+              <i className="fa-solid fa-check"></i>
+              <p>Security & Authenticatio</p>
+            </li>
+            <li>
+              <i className="fa-solid fa-check"></i>
+              <p>Progressive Web Apps (PWAs)</p>
             </li>
           </ul>
         </article>
