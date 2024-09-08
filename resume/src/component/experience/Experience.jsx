@@ -65,6 +65,13 @@ function Experience() {
                 <h4>MUI</h4>
                 <small className="text-light">Experienced</small>
               </div>
+            </article>{" "}
+            <article className="experience_details">
+              <i className="fa-solid fa-check"></i>
+              <div>
+                <h4>Next Js</h4>
+                <small className="text-light">Intermediate</small>
+              </div>
             </article>
           </div>
         </div>

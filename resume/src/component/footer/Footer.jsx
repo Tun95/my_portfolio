@@ -5,7 +5,7 @@ function Footer() {
   return (
     <footer>
       <a href="/#" className="footer_logo">
-        STARLAB
+        Olatunji Akande
       </a>
       <ul className="permalinks">
         <li>

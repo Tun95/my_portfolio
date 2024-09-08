@@ -15,7 +15,11 @@ nav {
 }
 nav a {
   background: transparent;
-  padding: 0.9rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 50%;
   display: flex;
   color: var(--color-light);
