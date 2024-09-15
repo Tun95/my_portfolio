@@ -11,7 +11,7 @@ import shopfinity from "../../asset/shopfinity.png";
 import thriller from "../../asset/thriller.png";
 import mernstore from "../../asset/mernstore.png";
 import poqe from "../../asset/poqe.png";
-
+import votersHq from "../../asset/votershq.png";
 function Portfolio() {
   return (
     <section id="portfolio">
@@ -19,6 +19,29 @@ function Portfolio() {
       <h2>Portfolio</h2>
 
       <div className="container portfolio_container">
+        <article className="portfolio_item">
+          <div className="portfolio_item-image">
+            <img src={votersHq} alt="port1" />
+          </div>
+          <h3>VotersHQ</h3>
+          <small>
+            VotersHq is a platform designed to empower citizens by allowing them
+            to vote on bills and elections. It provides users with access to
+            detailed information on legislative issues and elections, enabling
+            informed decision-making and active participation in the democratic
+            process.
+          </small>
+          <div className="portfolio_item-cta">
+            <a
+              href="https://voters-hq.vercel.app"
+              className="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Demo
+            </a>
+          </div>
+        </article>
         <article className="portfolio_item">
           <div className="portfolio_item-image">
             <img src={poqe} alt="port1" />
