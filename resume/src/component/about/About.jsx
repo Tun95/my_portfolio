@@ -23,7 +23,7 @@ function About() {
             <article className="about_card">
               <i className="fa-solid fa-users"></i>
               <h5>Clients</h5>
-              <small>3 clients served</small>
+              <small>3+ clients served</small>
             </article>
             <article className="about_card">
               <i className="fa-solid fa-folder"></i>
