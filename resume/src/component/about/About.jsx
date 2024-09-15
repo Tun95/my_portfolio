@@ -18,17 +18,17 @@ function About() {
             <article className="about_card">
               <i className="fa-solid fa-award"></i>
               <h5>Experience</h5>
-              <small>4+ Years Experience</small>
+              <small>5+ Years Experience</small>
             </article>
             <article className="about_card">
               <i className="fa-solid fa-users"></i>
               <h5>Clients</h5>
-              <small></small>
+              <small>3 clients served</small>
             </article>
             <article className="about_card">
               <i className="fa-solid fa-folder"></i>
               <h5>Projects</h5>
-              <small>??+ Completed in MERN</small>
+              <small>10+ Completed in MERN</small>
             </article>
           </div>
           <p>
