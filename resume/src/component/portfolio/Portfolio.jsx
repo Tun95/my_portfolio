@@ -12,6 +12,8 @@ import thriller from "../../asset/thriller.png";
 import mernstore from "../../asset/mernstore.png";
 import poqe from "../../asset/poqe.png";
 import votersHq from "../../asset/votershq.png";
+import osyr24 from "../../asset/osyr24.png";
+
 function Portfolio() {
   return (
     <section id="portfolio">
@@ -19,6 +21,30 @@ function Portfolio() {
       <h2>Portfolio</h2>
 
       <div className="container portfolio_container">
+        <article className="portfolio_item">
+          <div className="portfolio_item-image">
+            <img src={osyr24} alt="port1" />
+          </div>
+          <h3>#OSYR24</h3>
+          <small>
+            #OSYR24 is a MERN stack web application built with React and
+            TypeScript to support the Ondo State Youth Retreat 2024. It provides
+            event details, schedules, and registration to foster youth
+            engagement in leadership, community development, and growth
+            activities.
+          </small>
+          <div className="portfolio_item-cta">
+            <a
+              href="https://www.ondostateyouthretreat.com"
+              className="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Deploy
+            </a>
+          </div>
+        </article>
+
         <article className="portfolio_item">
           <div className="portfolio_item-image">
             <img src={votersHq} alt="port1" />
@@ -48,11 +74,11 @@ function Portfolio() {
           </div>
           <h3>PoQe Chopz</h3>
           <small>
-            PoQe Chopz features state-of-the-art 3-piece marvel wheels,
-            meticulously crafted from 6061 forged aluminum. Available in 20, 22,
-            and 24-inch sizes, these custom-built wheels are the ultimate
-            upgrade for your vehicle, offering unparalleled creativity and
-            innovation.
+            This project was built using the MERN stack (MongoDB, Express,
+            React, Node.js). It features a responsive front-end developed with
+            React and a back-end API using Node.js and Express, with MongoDB as
+            the database. Deployed using Vercel for a seamless and fast live
+            experience.
           </small>
           <div className="portfolio_item-cta">
             <a
@@ -65,6 +91,7 @@ function Portfolio() {
             </a>
           </div>
         </article>
+
         <article className="portfolio_item">
           <div className="portfolio_item-image">
             <img src={mernstore} alt="port1" />
