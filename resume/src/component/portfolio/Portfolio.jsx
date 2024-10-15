@@ -19,7 +19,6 @@ function Portfolio() {
     <section id="portfolio">
       <h5>My Recent Work</h5>
       <h2>Portfolio</h2>
-
       <div className="container portfolio_container">
         <article className="portfolio_item">
           <div className="portfolio_item-image">
@@ -35,12 +34,12 @@ function Portfolio() {
           </small>
           <div className="portfolio_item-cta">
             <a
-              href="https://www.ondostateyouthretreat.com"
+              href="https://osyr-24-demo.vercel.app/"
               className="btn btn-primary"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Live Deploy
+              Live Demo
             </a>
           </div>
         </article>
