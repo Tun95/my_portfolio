@@ -23,7 +23,7 @@ function Portfolio() {
       <div className="container portfolio_container">
         <article className="portfolio_item">
           <div className="portfolio_item-image">
-            <img src={edquity} alt="Edquity platform" />
+            <img src={edquity} alt="port1" />
           </div>
           <h3>Edquity</h3>
           <small>
