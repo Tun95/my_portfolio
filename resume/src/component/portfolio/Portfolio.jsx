@@ -13,14 +13,39 @@ import mernstore from "../../asset/mernstore.png";
 import poqe from "../../asset/poqe.png";
 import votersHq from "../../asset/votershq.png";
 import osyr24 from "../../asset/osyr24.png";
+import edquity from "../../asset/edquity.png";
 
 function Portfolio() {
   return (
     <section id="portfolio">
       <h5>My Recent Work</h5>
       <h2>Portfolio</h2>
-      
+
       <div className="container portfolio_container">
+        <article className="portfolio_item">
+          <div className="portfolio_item-image">
+            <img src={edquity} alt="Edquity platform" />
+          </div>
+          <h3>Edquity</h3>
+          <small>
+            Edquity, built with the MERN stack and JavaScript with Google OAuth,
+            empowers communities to report on local education and
+            infrastructure. It offers insights on facilities and resources,
+            amplifying community voices to drive educational improvements
+            through a user-friendly interface.
+          </small>
+          <div className="portfolio_item-cta">
+            <a
+              href="https://ownit-one.vercel.app/"
+              className="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Live Demo
+            </a>
+          </div>
+        </article>
+
         <article className="portfolio_item">
           <div className="portfolio_item-image">
             <img src={osyr24} alt="port1" />
