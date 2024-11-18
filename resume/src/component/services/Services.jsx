@@ -33,6 +33,7 @@ function Services() {
               <p>Cross Platform Compatibility</p>
             </li>
           </ul> */}
+          
         </article>
         {/* END OF UI/UX */}
         <article className="service">
