@@ -11,7 +11,7 @@ function Services() {
           <div className="service_head">
             <h3>UI/UX Design</h3>
           </div>
-          <ul className="service_list">
+          {/* <ul className="service_list">
             <li>
               <i className="fa-solid fa-check"></i>
               <p>Prototyping & Interactive Mockups</p>
@@ -32,7 +32,7 @@ function Services() {
               <i className="fa-solid fa-check"></i>
               <p>Cross Platform Compatibility</p>
             </li>
-          </ul>
+          </ul> */}
         </article>
         {/* END OF UI/UX */}
         <article className="service">
