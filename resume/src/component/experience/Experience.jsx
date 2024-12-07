@@ -34,6 +34,13 @@ function Experience() {
             <article className="experience_details">
               <i className="fa-solid fa-check"></i>
               <div>
+                <h4>Typescript</h4>
+                <small className="text-light">Experienced</small>
+              </div>{" "}
+            </article>
+            <article className="experience_details">
+              <i className="fa-solid fa-check"></i>
+              <div>
                 <h4>Bootstrap</h4>
                 <small className="text-light">Intermediate</small>
               </div>{" "}
@@ -98,6 +105,13 @@ function Experience() {
                 <h4>Express Js</h4>
                 <small className="text-light">Experienced</small>
               </div>
+            </article>{" "}
+            <article className="experience_details">
+              <i className="fa-solid fa-check"></i>
+              <div>
+                <h4>Typescript</h4>
+                <small className="text-light">Intermediate</small>
+              </div>{" "}
             </article>
             <article className="experience_details">
               <i className="fa-solid fa-check"></i>
@@ -117,6 +131,20 @@ function Experience() {
               <i className="fa-solid fa-check"></i>
               <div>
                 <h4>Python</h4>
+                <small className="text-light">Basic</small>
+              </div>
+            </article>
+            <article className="experience_details">
+              <i className="fa-solid fa-check"></i>
+              <div>
+                <h4>Redis</h4>
+                <small className="text-light">Basic</small>
+              </div>
+            </article>
+            <article className="experience_details">
+              <i className="fa-solid fa-check"></i>
+              <div>
+                <h4>Docker</h4>
                 <small className="text-light">Basic</small>
               </div>
             </article>
