@@ -3,6 +3,7 @@ import "./portfolio.css";
 import { portfolioData } from "./data";
 
 function Portfolio() {
+  
   return (
     <section id="portfolio">
       <h5>My Recent Work</h5>
