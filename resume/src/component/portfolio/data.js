@@ -17,6 +17,15 @@ import mintly from "../../asset/mintly.png";
 import outsidelab from "../../asset/outsidelab.png";
 
 export const portfolioData = [
+  // {
+  //   id: 17,
+  //   image: stablestack,
+  //   title: "Stablestack (Fintech)",
+  //   description:
+  //     "OutsideLab is a non-profit innovation platform delivering tech and sustainability solutions, plus event space management tools. It connects innovators with resources, fostering collaboration and impact in the tech and sustainability sectors. The platform features a user-friendly interface for managing events, showcasing projects, and facilitating community engagement.",
+  //   demo: "https://dashboard.stablestack.xyz/",
+  //   github: "",
+  // },
   {
     id: 16,
     image: outsidelab,

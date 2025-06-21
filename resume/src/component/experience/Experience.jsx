@@ -1,5 +1,7 @@
+// Experience.js
 import React from "react";
 import "./experience.css";
+import { experienceData } from "./data";
 
 function Experience() {
   return (
@@ -10,144 +12,29 @@ function Experience() {
         <div className="experience_frontend">
           <h3>Frontend Development</h3>
           <div className="experience_content">
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>HTML</h4>
-                <small className="text-light">Experienced</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>CSS</h4>
-                <small className="text-light">Experienced</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Javascript</h4>
-                <small className="text-light">Experienced</small>
-              </div>{" "}
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Typescript</h4>
-                <small className="text-light">Experienced</small>
-              </div>{" "}
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Bootstrap</h4>
-                <small className="text-light">Intermediate</small>
-              </div>{" "}
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>SCSS</h4>
-                <small className="text-light">Experienced</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>React</h4>
-                <small className="text-light">Experienced</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Redux</h4>
-                <small className="text-light">Experienced</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>MUI</h4>
-                <small className="text-light">Experienced</small>
-              </div>
-            </article>{" "}
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Next Js</h4>
-                <small className="text-light">Intermediate</small>
-              </div>
-            </article>
+            {experienceData.frontend.map((skill, index) => (
+              <article key={index} className="experience_details">
+                <i className="fa-solid fa-check"></i>
+                <div>
+                  <h4>{skill.name}</h4>
+                  <small className="text-light">{skill.level}</small>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
         <div className="experience_backend">
           <h3>Backend Development</h3>
           <div className="experience_content">
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Node Js</h4>
-                <small className="text-light">Experienced</small>
-              </div>{" "}
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>MongoDb</h4>
-                <small className="text-light">Experienced</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Express Js</h4>
-                <small className="text-light">Experienced</small>
-              </div>
-            </article>{" "}
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Typescript</h4>
-                <small className="text-light">Intermediate</small>
-              </div>{" "}
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>PHP</h4>
-                <small className="text-light">Basic</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>MySQL</h4>
-                <small className="text-light">Basic</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Python</h4>
-                <small className="text-light">Basic</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Redis</h4>
-                <small className="text-light">Basic</small>
-              </div>
-            </article>
-            <article className="experience_details">
-              <i className="fa-solid fa-check"></i>
-              <div>
-                <h4>Docker</h4>
-                <small className="text-light">Basic</small>
-              </div>
-            </article>
+            {experienceData.backend.map((skill, index) => (
+              <article key={index} className="experience_details">
+                <i className="fa-solid fa-check"></i>
+                <div>
+                  <h4>{skill.name}</h4>
+                  <small className="text-light">{skill.level}</small>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </div>

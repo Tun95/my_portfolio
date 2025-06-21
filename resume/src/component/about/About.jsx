@@ -18,7 +18,7 @@ function About() {
             <article className="about_card">
               <i className="fa-solid fa-award"></i>
               <h5>Experience</h5>
-              <small>5 Years Experience</small>
+              <small>6 Years Experience</small>
             </article>
             <article className="about_card">
               <i className="fa-solid fa-users"></i>
@@ -32,11 +32,15 @@ function About() {
             </article>
           </div>
           <p>
-            Welcome to my portfolio! I'm Olatunji Akande, a MERN developer
-            specializing in creating dynamic and interactive web applications.
-            With expertise in MongoDB, Express, React, and Node.js, I combine my
-            technical skills with a passion for delivering high-quality and
-            innovative solutions. Let's explore my work together!
+            I'm Olatunji Akande, a Full-Stack Developer with extensive
+            experience across multiple web development stack. Specializing in
+            JavaScript/TypeScript ecosystems, I build robust applications using
+            React, Next.js, and Node.js with scalable backend architectures. My
+            expertise includes database design (MongoDB, PostgreSQL, MySQL),
+            state management (Redux), and modern styling (Tailwind, MUI). With
+            additional experience in performance optimization (Redis), I deliver
+            complete solutions that are both powerful and maintainable. Let's
+            create something exceptional together!
           </p>
           <a href="#contact" className="btn btn-primary">
             Let's Talk
