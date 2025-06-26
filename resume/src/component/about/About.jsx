@@ -28,7 +28,7 @@ function About() {
             <article className="about_card">
               <i className="fa-solid fa-folder"></i>
               <h5>Projects</h5>
-              <small>??+ Completed in MERN</small>
+              <small>??+ Completed</small>
             </article>
           </div>
           <p>

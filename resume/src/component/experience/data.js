@@ -10,7 +10,7 @@ export const experienceData = {
     { name: "React", level: "Experienced" },
     { name: "Redux", level: "Experienced" },
     { name: "MUI", level: "Experienced" },
-    { name: "Next Js", level: "Intermediate" },
+    { name: "Next Js", level: "Experienced" },
     { name: "Bootstrap", level: "Intermediate" },
   ],
   backend: [
@@ -19,7 +19,9 @@ export const experienceData = {
     { name: "MySQL", level: "Experienced" },
     { name: "Postgres", level: "Experienced" },
     { name: "Express Js", level: "Experienced" },
+    { name: "Nest Js", level: "Experienced" },
     { name: "Redis", level: "Experienced" },
+    { name: "Supabase", level: "Intermediate" },
     { name: "Typescript", level: "Intermediate" },
     { name: "PHP", level: "Basic" },
     { name: "Python", level: "Basic" },
