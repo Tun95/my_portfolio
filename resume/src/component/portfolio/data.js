@@ -16,8 +16,18 @@ import edquity from "../../asset/edquity.png";
 import mintly from "../../asset/mintly.png";
 import outsidelab from "../../asset/outsidelab.png";
 import stablestack from "../../asset/stablestack.png";
+import stabledoc from "../../asset/stabledoc.png";
 
 export const portfolioData = [
+  {
+    id: 18,
+    image: stabledoc,
+    title: "Stablestack (API Docs)",
+    description:
+      "As Full Stack Developer, I designed and built the API docs using Mintlify, ensuring clear endpoints, code samples, and authentication flows. Documented payment routing, smart accounts, and settlement APIs for seamless developer integration.",
+    demo: "https://docs.stablestack.xyz/introduction",
+    github: "",
+  },
   {
     id: 17,
     image: stablestack,
