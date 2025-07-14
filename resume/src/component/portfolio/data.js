@@ -15,17 +15,18 @@ import osyr24 from "../../asset/osyr24.png";
 import edquity from "../../asset/edquity.png";
 import mintly from "../../asset/mintly.png";
 import outsidelab from "../../asset/outsidelab.png";
+import stablestack from "../../asset/stablestack.png";
 
 export const portfolioData = [
-  // {
-  //   id: 17,
-  //   image: stablestack,
-  //   title: "Stablestack (Fintech)",
-  //   description:
-  //     "OutsideLab is a non-profit innovation platform delivering tech and sustainability solutions, plus event space management tools. It connects innovators with resources, fostering collaboration and impact in the tech and sustainability sectors. The platform features a user-friendly interface for managing events, showcasing projects, and facilitating community engagement.",
-  //   demo: "https://dashboard.stablestack.xyz/",
-  //   github: "",
-  // },
+  {
+    id: 17,
+    image: stablestack,
+    title: "Stablestack (Fintech)",
+    description:
+      "As Full Stack Developer, I built a stablecoin payment router with React/Node/Solidity. Implemented smart accounts, gasless transactions, and multi-chain settlements. The platform enables instant fiat-to-crypto conversions with compliant KYC/AML checks through our orchestration API.",
+    demo: "https://dashboard.stablestack.xyz/",
+    github: "",
+  },
   {
     id: 16,
     image: outsidelab,
