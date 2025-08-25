@@ -43,7 +43,7 @@ export const portfolioData = [
     title: "Outside Innovation Lab",
     description:
       "OutsideLab is a non-profit innovation platform delivering tech and sustainability solutions, plus event space management tools. It connects innovators with resources, fostering collaboration and impact in the tech and sustainability sectors. The platform features a user-friendly interface for managing events, showcasing projects, and facilitating community engagement.",
-    demo: "https://outsidelab.org/",
+    demo: "https://outside-lab.netlify.app/",
     github: "",
   },
   {
