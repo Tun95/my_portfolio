@@ -36,7 +36,7 @@ export const portfolioData = [
     title: "Real Estate Deal Analyzer",
     description:
       "As Full Stack Developer, I created an analytical tool for evaluating property investments. Developed algorithms for ROI calculation, market analysis, and investment scoring to help users make data-driven real estate decisions.",
-    demo: "https://realestateanalyzer.vercel.app",
+    demo: "https://real-estate-deal-analyzer-e7l6.vercel.app",
     github: "",
   },
   {
