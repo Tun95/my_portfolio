@@ -27,7 +27,7 @@ export const portfolioData = [
     title: "Opportuniverse",
     description:
       "As Full Stack Developer, I built a comprehensive platform for job and scholarship applications. Implemented user authentication, application tracking, and admin dashboards for managing opportunities and candidate submissions.",
-    demo: "https://opportuniverse.netlify.app",
+    demo: "https://opportuniverse-peze.vercel.app",
     github: "",
   },
   {
@@ -36,7 +36,7 @@ export const portfolioData = [
     title: "Real Estate Deal Analyzer",
     description:
       "As Full Stack Developer, I created an analytical tool for evaluating property investments. Developed algorithms for ROI calculation, market analysis, and investment scoring to help users make data-driven real estate decisions.",
-    demo: "https://realestateanalyzer.netlify.app",
+    demo: "https://realestateanalyzer.vercel.app",
     github: "",
   },
   {
