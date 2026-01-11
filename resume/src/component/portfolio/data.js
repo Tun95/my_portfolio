@@ -19,8 +19,18 @@ import stablestack from "../../asset/stablestack.png";
 import stabledoc from "../../asset/stabledoc.png";
 import realestate from "../../asset/realestate.png";
 import opportuniverse from "../../asset/opportuniverse.png";
+import mozofy from "../../asset/mozofy.png";
 
 export const portfolioData = [
+  {
+    id: 21,
+    image: mozofy,
+    title: "Mozofy - Real Estate OS",
+    description:
+      "As Full Stack Developer, I built a comprehensive real estate operating system using MERN stack. Developed an all-in-one platform for property management, deal tracking, and payment processing for estate developers and marketers.",
+    demo: "https://www.mozofy.com/",
+    github: "",
+  },
   {
     id: 20,
     image: opportuniverse,
