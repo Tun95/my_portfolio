@@ -63,7 +63,7 @@ export const portfolioData = [
     image: stablestack,
     title: "Stablestack (Fintech)",
     description:
-      "As Full Stack Developer, I built a stablecoin payment router with React/Node/Solidity. Implemented smart accounts, gasless transactions, and multi-chain settlements. The platform enables instant fiat-to-crypto conversions with compliant KYC/AML checks through our orchestration API.",
+      "As Full Stack Developer, I built a stablecoin payment router with React/Node. Implemented smart accounts, gasless transactions, and multi-chain settlements. The platform enables instant fiat-to-crypto conversions with compliant KYC/AML checks through our orchestration API.",
     demo: "https://dashboard.stablestack.xyz/",
     github: "",
   },
