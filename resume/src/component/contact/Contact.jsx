@@ -26,7 +26,7 @@ function Contact() {
     validationSchema: validationSchema,
     onSubmit: async (values, actions) => {
       try {
-        const response = await axios.post(`${request}/api/message`, {
+        await axios.post(`${request}/api/message`, {
           name: values.name,
           email: values.email,
           subject: values.subject,

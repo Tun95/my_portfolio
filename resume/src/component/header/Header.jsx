@@ -1,7 +1,7 @@
 import React from "react";
 import CTA from "./CTA.jsx";
 import "./header.css";
-import me from "../../asset/me.png";
+// import me from "../../asset/me.png";
 import HeaderSocial from "./HeaderSocial.jsx";
 
 function Header() {
