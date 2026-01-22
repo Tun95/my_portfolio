@@ -27,7 +27,7 @@ export const portfolioData = [
     image: mozofy,
     title: "Mozofy - Real Estate OS",
     description:
-      "As Full Stack Developer, I built a comprehensive real estate operating system using MERN stack. Developed an all-in-one platform for property management, deal tracking, and payment processing for estate developers and marketers.",
+      "As Full Stack Developer, I built a comprehensive real estate operating system using PERN stack. Developed an all-in-one platform for property management, deal tracking, and payment processing for estate developers and marketers.",
     demo: "https://www.mozofy.com/",
     github: "",
   },
