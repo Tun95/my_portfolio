@@ -20,8 +20,18 @@ import stabledoc from "../../asset/stabledoc.png";
 import realestate from "../../asset/realestate.png";
 import opportuniverse from "../../asset/opportuniverse.png";
 import mozofy from "../../asset/mozofy.png";
+import abbas from "../../asset/abbas.png";
 
 export const portfolioData = [
+  {
+    id: 22,
+    image: abbas,
+    title: "Abba's Court Ministries",
+    description:
+      "Christian fellowship platform built with MERN stack, offering worship resources, event management, and community features for spiritual growth.",
+    demo: "https://abbas-court.vercel.app",
+    github: "",
+  },
   {
     id: 21,
     image: mozofy,

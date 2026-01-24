@@ -10,9 +10,14 @@ function Portfolio() {
       <div className="container portfolio_container">
         {portfolioData.map((item) => (
           <article className="portfolio_item" key={item.id}>
-            <div className="portfolio_item-image">
+            <a
+              href={item.demo}
+              className="portfolio_item-image"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <img src={item.image} alt={item.title} />
-            </div>
+            </a>
             <h3>{item.title}</h3>
             <small>{item.description}</small>
             <div className="portfolio_item-cta">
