@@ -22,7 +22,7 @@ export const experienceData = {
     { name: "Nest Js", level: "Experienced" },
     { name: "Redis", level: "Experienced" },
     { name: "Supabase", level: "Intermediate" },
-    { name: "Typescript", level: "Intermediate" },
+    { name: "Prisma", level: "Intermediate" },
     { name: "PHP", level: "Basic" },
     { name: "Python", level: "Basic" },
     { name: "Docker", level: "Basic" },
