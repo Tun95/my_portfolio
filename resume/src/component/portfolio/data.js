@@ -21,8 +21,18 @@ import realestate from "../../asset/realestate.png";
 import opportuniverse from "../../asset/opportuniverse.png";
 import mozofy from "../../asset/mozofy.png";
 import abbas from "../../asset/abbas.png";
+import builditlab from "../../asset/builditlab.png";
 
 export const portfolioData = [
+  {
+    id: 23,
+    image: builditlab,
+    title: "BuilditLab",
+    description:
+      "Software development company helping startups and growing businesses design, build, and launch reliable digital products — from MVPs to enterprise applications that solve real business problems.",
+    demo: "https://builditlab.netlify.app",
+    github: "",
+  },
   {
     id: 22,
     image: abbas,
