@@ -22,8 +22,18 @@ import opportuniverse from "../../asset/opportuniverse.png";
 import mozofy from "../../asset/mozofy.png";
 import abbas from "../../asset/abbas.png";
 import builditlab from "../../asset/builditlab.png";
+import henosis from "../../asset/henosis.png";
 
 export const portfolioData = [
+  {
+    id: 24,
+    image: henosis,
+    title: "Henosis Intl.",
+    description:
+      "Nonprofit organization empowering vulnerable communities through education, health initiatives, and youth development programs.",
+    demo: "https://henosis-intl.netlify.app",
+    github: "",
+  },
   {
     id: 23,
     image: builditlab,
