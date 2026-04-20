@@ -25,8 +25,17 @@ import builditlab from "../../asset/builditlab.png";
 import henosis from "../../asset/henosis.png";
 
 export const portfolioData = [
-  {
+   {
     id: 24,
+    image: mozofy,
+    title: "Mozofy - Real Estate OS",
+    description:
+      "As Full Stack Developer, I built a comprehensive real estate operating system using PERN stack. Developed an all-in-one platform for property management, deal tracking, and payment processing for estate developers and marketers.",
+    demo: "https://staging.mozofy.com/",
+    github: "",
+  },
+  {
+    id: 23,
     image: henosis,
     title: "Henosis Intl.",
     description:
@@ -35,7 +44,7 @@ export const portfolioData = [
     github: "",
   },
   {
-    id: 23,
+    id: 22,
     image: builditlab,
     title: "BuilditLab",
     description:
@@ -44,21 +53,12 @@ export const portfolioData = [
     github: "",
   },
   {
-    id: 22,
+    id: 21,
     image: abbas,
     title: "Abba's Court Ministries",
     description:
       "Christian fellowship platform built with MERN stack, offering worship resources, event management, and community features for spiritual growth.",
     demo: "https://abbas-court.vercel.app",
-    github: "",
-  },
-  {
-    id: 21,
-    image: mozofy,
-    title: "Mozofy - Real Estate OS",
-    description:
-      "As Full Stack Developer, I built a comprehensive real estate operating system using PERN stack. Developed an all-in-one platform for property management, deal tracking, and payment processing for estate developers and marketers.",
-    demo: "https://www.mozofy.com/",
     github: "",
   },
   {
