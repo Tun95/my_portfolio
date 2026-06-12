@@ -29,9 +29,9 @@ export const portfolioData = [
   {
     id: 25,
     image: wale_lab,
-    title: "Wale Lab - Mozofy Real Estate OS",
+    title: "Wale Lab",
     description:
-      "Built at Wale Lab, this comprehensive real estate operating system uses PNPM and NestJS (PERN stack). An all-in-one platform for property management, deal tracking, and payment processing for estate developers and marketers, showcasing innovation and real-world applications.",
+      "The Nexus of Innovation and Real World Applications. Built with PNPM and NestJS (PERN stack). A comprehensive platform for property management, deal tracking, and payment processing for estate developers and marketers, driving Africa's progress through innovative technology solutions.",
     demo: "https://lab.wale.university/",
     github: "",
   },
