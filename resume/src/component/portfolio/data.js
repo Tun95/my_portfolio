@@ -23,9 +23,19 @@ import mozofy from "../../asset/mozofy.png";
 import abbas from "../../asset/abbas.png";
 import builditlab from "../../asset/builditlab.png";
 import henosis from "../../asset/henosis.png";
+import wale_lab from "../../asset/wale_lab.png";
 
 export const portfolioData = [
-   {
+  {
+    id: 25,
+    image: wale_lab,
+    title: "Wale Lab - Mozofy Real Estate OS",
+    description:
+      "Built at Wale Lab, this comprehensive real estate operating system uses PNPM and NestJS (PERN stack). An all-in-one platform for property management, deal tracking, and payment processing for estate developers and marketers, showcasing innovation and real-world applications.",
+    demo: "https://lab.wale.university/",
+    github: "",
+  },
+  {
     id: 24,
     image: mozofy,
     title: "Mozofy - Real Estate OS",
