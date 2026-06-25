@@ -165,7 +165,8 @@ export const portfolioData = [
     id: 10,
     image: mernstore,
     title: "MernStore",
-    description: "[personal project]",
+    description:
+      "A full-featured e-commerce platform built with the MERN stack (MongoDB, Express.js, React, Node.js). This personal project showcases a complete online shopping experience with user authentication, product browsing, shopping cart functionality, order management, and secure payment processing. The application features a responsive UI with real-time inventory updates, user profile management, order history tracking, and an admin dashboard for product and order management. Built as a demonstration of full-stack development capabilities, MernStore implements best practices in state management, API design, and database modeling.",
     demo: "https://mernstore-app.vercel.app/",
     github: "https://github.com/Tun95/mernstore",
   },
