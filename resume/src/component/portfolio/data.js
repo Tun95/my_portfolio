@@ -24,8 +24,18 @@ import abbas from "../../asset/abbas.png";
 import builditlab from "../../asset/builditlab.png";
 import henosis from "../../asset/henosis.png";
 import wale_lab from "../../asset/wale_lab.png";
+import marketverse from "../../asset/marketverse.png";
 
 export const portfolioData = [
+  {
+    id: 26,
+    image: marketverse,
+    title: "MarketVerse",
+    description:
+      "A multi-vendor marketplace platform built with NestJS, Prisma, and PostgreSQL on the backend and React/TypeScript with Tailwind on the frontend. Features multi-provider payments (Paystack, PayPal), real-time socket-based chat, a referral commission system, and a full permissions/team module — built to solve cross-border payments for African merchants.",
+    demo: "https://marketverse.store/",
+    github: "",
+  },
   {
     id: 25,
     image: wale_lab,
