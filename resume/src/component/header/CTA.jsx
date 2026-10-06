@@ -1,5 +1,5 @@
 import React from "react";
-import TunjiAkande from "../../asset/TunjiAkande.pdf";
+import TunjiAkande from "../../asset/Tunji_Akande_Resume.pdf";
 
 function CTA() {
   return (
