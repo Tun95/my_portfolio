@@ -23,7 +23,7 @@ export const experienceData = {
     { name: "Redis", level: "Experienced" },
     { name: "Supabase", level: "Intermediate" },
     { name: "Prisma", level: "Intermediate" },
-    { name: "PHP", level: "Basic" },
+    { name: "PHP", level: "Intermediate" },
     { name: "Python", level: "Basic" },
     { name: "Docker", level: "Basic" },
   ],
