@@ -25,7 +25,7 @@ import builditlab from "../../asset/builditlab.png";
 import henosis from "../../asset/henosis.png";
 import wale_lab from "../../asset/wale_lab.png";
 import marketverse from "../../asset/marketverse.png";
-import playstoreApps from "../../assets/playstore.png";
+import playstoreApps from "../../asset/playstore.png";
 
 
 export const portfolioData = [
