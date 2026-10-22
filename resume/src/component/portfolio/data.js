@@ -25,8 +25,19 @@ import builditlab from "../../asset/builditlab.png";
 import henosis from "../../asset/henosis.png";
 import wale_lab from "../../asset/wale_lab.png";
 import marketverse from "../../asset/marketverse.png";
+import playstoreApps from "../../assets/playstore.png";
+
 
 export const portfolioData = [
+  {
+    id: 99, // use the next free id
+    image: playstoreApps,
+    title: "Android Games on Google Play",
+    description:
+      "Puzzle Mayan, Tiki Blast, Puzzle Block Wild and more, published under MV Marketplace Technologies.",
+    demo: "https://play.google.com/store/apps/developer?id=MV+Marketplace+Technologies",
+    cta: "View on Play Store",
+  },
   {
     id: 26,
     image: marketverse,

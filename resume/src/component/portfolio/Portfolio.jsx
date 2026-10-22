@@ -37,7 +37,7 @@ function Portfolio() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Live Demo
+                {item.cta || "Live Demo"}
               </a>
             </div>
           </article>
