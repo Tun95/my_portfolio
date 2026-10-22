@@ -54,6 +54,66 @@ textarea {
   height: 150px;
 }
 
+/*======= LOADING STATE =======*/
+.contact_submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  align-self: flex-start;
+}
+.contact_submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.contact_spinner {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: contact-spin 0.7s linear infinite;
+}
+@keyframes contact-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+form input:disabled,
+form textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/*======= SUCCESS MESSAGE =======*/
+.contact_success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 2.5rem 1.5rem;
+  background: var(--color-bg-variant);
+  border: 1px solid var(--color-primary-variant);
+  border-radius: 1.2rem;
+  align-self: start;
+}
+.contact_success i {
+  font-size: 3rem;
+  color: var(--color-primary);
+}
+.contact_success p {
+  max-width: 34ch;
+  color: var(--color-light);
+}
+
+/*======= ERROR MESSAGE =======*/
+.contact_error {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+}
+
 /*======= MEDIA QUERIES (MEDIUM DEVICES) =======*/
 @media screen and (max-width: 1024px) {
   .container.contact_container {
