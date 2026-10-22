@@ -30,7 +30,7 @@ import playstoreApps from "../../assets/playstore.png";
 
 export const portfolioData = [
   {
-    id: 99, // use the next free id
+    id: 27, // use the next free id
     image: playstoreApps,
     title: "Android Games on Google Play",
     description:
