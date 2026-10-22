@@ -24,6 +24,7 @@ export const experienceData = {
     { name: "Supabase", level: "Intermediate" },
     { name: "Prisma", level: "Experienced" },
     { name: "PHP", level: "Experienced" },
+    { name: "Laravel", level: "Experienced" },
     { name: "Python", level: "Basic" },
     { name: "Docker", level: "Basic" },
   ],
