@@ -27,7 +27,6 @@ import wale_lab from "../../asset/wale_lab.png";
 import marketverse from "../../asset/marketverse.png";
 import playstoreApps from "../../asset/playstore.png";
 
-
 export const portfolioData = [
   {
     id: 27, // use the next free id
@@ -65,7 +64,7 @@ export const portfolioData = [
     demo: "https://mozofy.com/",
     github: "",
   },
-  
+
   {
     id: 23,
     image: henosis,
