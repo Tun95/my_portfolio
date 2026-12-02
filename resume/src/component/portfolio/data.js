@@ -65,6 +65,7 @@ export const portfolioData = [
     demo: "https://mozofy.com/",
     github: "",
   },
+  
   {
     id: 23,
     image: henosis,
