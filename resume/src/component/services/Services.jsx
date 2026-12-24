@@ -30,6 +30,7 @@ const servicesData = [
     title: "Mobile, MVPs & Customization",
     items: [
       "Android Apps & Play Store Publishing",
+      "Windows Desktop Apps & Microsoft Store Publishing",
       "Progressive Web Apps (PWAs)",
       "MVP Builds for Startups",
       "Rebranding & White-Labeling Existing Platforms",
