@@ -26,8 +26,18 @@ import henosis from "../../asset/henosis.png";
 import wale_lab from "../../asset/wale_lab.png";
 import marketverse from "../../asset/marketverse.png";
 import playstoreApps from "../../asset/playstore.png";
+import msStoreApp from "../../asset/msstore.png";
 
 export const portfolioData = [
+  {
+    id: 28,
+    image: msStoreApp,
+    title: "Whiteboard Wave Studio on Microsoft Store",
+    description:
+      "A Windows desktop app that turns images and scripts into whiteboard videos, manhwa recaps and edited clips, published under MV Marketplace Technologies.",
+    demo: "https://apps.microsoft.com/detail/9NJ6VVKTNZ95",
+    cta: "Get it on Microsoft Store",
+  },
   {
     id: 27, // use the next free id
     image: playstoreApps,
